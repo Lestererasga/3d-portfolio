@@ -180,11 +180,11 @@ export const myProjects = [
   },
   {
     title: "GWP Stock Inventory System",
-    desc: "The GWP Stock Inventory System is a web-based inventory system built using CodeIgniter, featuring product management, stock tracking, and reporting. Includes role-based access, responsive design, and dynamic data handling with MySQL, Bootstrap, and jQuery. Demonstrates my skills in full-stack development and scalable web applications.",
+    desc: "GWP Stock Inventory System is a full-stack inventory and warehouse management application developed using Laravel, Livewire, Vite, and MySQL. It streamlines inventory operations through QR code-based receiving, real-time stock management, order processing, and role-based access control. Built with a scalable architecture and responsive interface, the system demonstrates my ability to develop modern, business-critical web applications using the Laravel ecosystem.",
     // subdesc:
     //   "Built as a unique Software-as-a-Service app with Next.js 14, Tailwind CSS, TypeScript, Framer Motion and Convex, Podcastr is designed for optimal performance and scalability.",
     // href: "",
-    texture: "textures/project/project9.mp4",
+    texture: "textures/project/gwp.mp4",
     logo: "assets/circle.svg",
     logoStyle: {
       backgroundColor: "#2A1816",
@@ -195,13 +195,55 @@ export const myProjects = [
     tags: [
       {
         id: 1,
-        name: "Code Igniter",
-        path: "assets/codeigniter.svg",
+        name: "Laravel",
+        path: "assets/laravel.png",
       },
       {
         id: 2,
-        name: "Bootstrap",
-        path: "assets/bootstrap.svg",
+        name: "Vite",
+        path: "assets/vite.svg",
+      },
+      {
+        id: 3,
+        name: "PHP",
+        path: "assets/php.svg",
+      },
+      {
+        id: 4,
+        name: "MySql",
+        path: "assets/mysql.svg",
+      },
+      {
+        id: 5,
+        name: "JQuery",
+        path: "assets/jquery.svg",
+      },
+    ],
+  },
+  {
+    title: "Multi Inventory System",
+    desc: "Multi Inventory System is a full-stack inventory and warehouse management application developed using Laravel, Livewire, Vite, and MySQL. It streamlines inventory operations through QR code-based receiving, real-time stock management, order processing, and role-based access control. Built with a scalable architecture and responsive interface, the system demonstrates my ability to develop modern, business-critical web applications using the Laravel ecosystem.",
+    // subdesc:
+    //   "Built as a unique Software-as-a-Service app with Next.js 14, Tailwind CSS, TypeScript, Framer Motion and Convex, Podcastr is designed for optimal performance and scalability.",
+    // href: "",
+    texture: "textures/project/spetech.mp4",
+    logo: "assets/circle.svg",
+    logoStyle: {
+      backgroundColor: "#2A1816",
+      border: "0.2px solid #36201D",
+      boxShadow: "0px 0px 60px 0px #AA3C304D",
+    },
+    spotlight: "assets/spotlight1.png",
+    tags: [
+      {
+        id: 1,
+        name: "Laravel",
+        path: "assets/laravel.png",
+      },
+      {
+        id: 2,
+        name: "Vite",
+        path: "assets/vite.svg",
       },
       {
         id: 3,

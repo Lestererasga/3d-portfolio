@@ -21,7 +21,7 @@ const About = () => {
         <div className="col-span-1 xl:row-span-3">
           <div className="grid-container">
             <img
-              src="./assets/grid1.png"
+              src="./assets/profile.png"
               alt="grid-1"
               className="w-full sm:h-[276px] h-fit object-contain"
             />
@@ -29,7 +29,7 @@ const About = () => {
             <div>
               <p className="grid-headtext">Hi, I’m Lester Erasga</p>
               <p className="grid-subtext">
-                With 8 years of experience, I have honed my skills in both
+                With 9 years of experience, I have honed my skills in both
                 frontend and backend dev, creating dynamic and responsive
                 websites.
               </p>
@@ -40,7 +40,7 @@ const About = () => {
         <div className="col-span-1 xl:row-span-3">
           <div className="grid-container">
             <img
-              src="./assets/techstack.png"
+              src="./assets/techstack2.png"
               alt="grid-2"
               className="w-full sm:h-[276px] h-fit object-contain"
             />
@@ -115,9 +115,9 @@ const About = () => {
         <div className="xl:col-span-1 xl:row-span-2">
           <div className="grid-container">
             <img
-              src="./assets/grid4.png"
+              src="./assets/plane.png"
               alt="grid-4"
-              className="w-full md:h-[126px] sm:h-[276px] h-fit object-cover sm:object-top"
+              className="w-full md:h-[126px] sm:h-[276px] h-fit object-cover sm:object-center"
             />
 
             <div className="space-y-2">

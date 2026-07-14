@@ -11,6 +11,7 @@ import Button from "../components/Button.jsx";
 import Target from "../components/Target.jsx";
 import CanvasLoader from "../components/CanvasLoader.jsx";
 import HeroCamera from "../components/HeroCamera.jsx";
+import ErrorBoundary from "../components/ErrorBoundary.jsx";
 import { calculateSizes } from "../constants/index.js";
 import { WebRoom } from "../components/WebRoom.jsx";
 
@@ -32,31 +33,33 @@ const Hero = () => {
       </div>
 
       <div className="w-full h-full absolute inset-0">
-        <Canvas className="w-full h-full">
-          <Suspense fallback={<CanvasLoader />}>
-            {/* To hide controller */}
-            <Leva hidden />
-            <PerspectiveCamera makeDefault position={[0, 0, 30]} />
+        <ErrorBoundary>
+          <Canvas className="w-full h-full">
+            <Suspense fallback={<CanvasLoader />}>
+              {/* To hide controller */}
+              <Leva hidden />
+              <PerspectiveCamera makeDefault position={[0, 0, 30]} />
 
-            <HeroCamera isMobile={isMobile}>
-              <WebRoom
-                scale={sizes.deskScale}
-                position={sizes.deskPosition}
-                rotation={[0, 11, 0]}
-              />
-            </HeroCamera>
+              <HeroCamera isMobile={isMobile}>
+                <WebRoom
+                  scale={sizes.deskScale}
+                  position={sizes.deskPosition}
+                  rotation={[0, 11, 0]}
+                />
+              </HeroCamera>
 
-            <group>
-              <Target position={sizes.targetPosition} />
-              <ReactLogo position={sizes.reactLogoPosition} />
-              <Rings position={sizes.ringPosition} />
-              <Cube position={sizes.cubePosition} />
-            </group>
+              <group>
+                <Target position={sizes.targetPosition} />
+                <ReactLogo position={sizes.reactLogoPosition} />
+                <Rings position={sizes.ringPosition} />
+                <Cube position={sizes.cubePosition} />
+              </group>
 
-            <ambientLight intensity={1} />
-            <directionalLight position={[10, 10, 10]} intensity={0.5} />
-          </Suspense>
-        </Canvas>
+              <ambientLight intensity={1} />
+              <directionalLight position={[10, 10, 10]} intensity={0.5} />
+            </Suspense>
+          </Canvas>
+        </ErrorBoundary>
       </div>
 
       <div className="absolute bottom-7 left-0 right-0 w-full z-10 c-space">
